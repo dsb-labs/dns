@@ -42,7 +42,7 @@ jobs:
           password: ${{ github.token }}
 
       - name: Install cosign
-        uses: sigstore/cosign-installer@v4.1.2
+        uses: sigstore/cosign-installer@v4.1.4
 
       - name: Publish release
         env:
